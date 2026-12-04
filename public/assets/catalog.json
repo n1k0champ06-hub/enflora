@@ -1,0 +1,929 @@
+[
+ {
+  "key": "rose:red",
+  "variety": "rose",
+  "colour": "red",
+  "name": "Red rose",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 40
+ },
+ {
+  "key": "rose:blush",
+  "variety": "rose",
+  "colour": "blush",
+  "name": "Blush rose",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 30
+ },
+ {
+  "key": "rose:white",
+  "variety": "rose",
+  "colour": "white",
+  "name": "White rose",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 24
+ },
+ {
+  "key": "rose:peach",
+  "variety": "rose",
+  "colour": "peach",
+  "name": "Peach rose",
+  "role": "focal",
+  "price": 4,
+  "stock": 18
+ },
+ {
+  "key": "rose:pink",
+  "variety": "rose",
+  "colour": "pink",
+  "name": "Pink rose",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 24
+ },
+ {
+  "key": "peony:pink",
+  "variety": "peony",
+  "colour": "pink",
+  "name": "Pink peony",
+  "role": "focal",
+  "price": 6,
+  "stock": 12
+ },
+ {
+  "key": "peony:white",
+  "variety": "peony",
+  "colour": "white",
+  "name": "White peony",
+  "role": "focal",
+  "price": 6,
+  "stock": 8
+ },
+ {
+  "key": "peony:coral",
+  "variety": "peony",
+  "colour": "coral",
+  "name": "Coral peony",
+  "role": "focal",
+  "price": 7,
+  "stock": 6
+ },
+ {
+  "key": "ranunculus:pink",
+  "variety": "ranunculus",
+  "colour": "pink",
+  "name": "Pink ranunculus",
+  "role": "focal",
+  "price": 3,
+  "stock": 20
+ },
+ {
+  "key": "ranunculus:orange",
+  "variety": "ranunculus",
+  "colour": "orange",
+  "name": "Orange ranunculus",
+  "role": "focal",
+  "price": 3,
+  "stock": 16
+ },
+ {
+  "key": "ranunculus:white",
+  "variety": "ranunculus",
+  "colour": "white",
+  "name": "White ranunculus",
+  "role": "focal",
+  "price": 3,
+  "stock": 14
+ },
+ {
+  "key": "dahlia:burgundy",
+  "variety": "dahlia",
+  "colour": "burgundy",
+  "name": "Burgundy dahlia",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 10
+ },
+ {
+  "key": "dahlia:peach",
+  "variety": "dahlia",
+  "colour": "peach",
+  "name": "Peach dahlia",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 10
+ },
+ {
+  "key": "dahlia:pink",
+  "variety": "dahlia",
+  "colour": "pink",
+  "name": "Pink dahlia",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 10
+ },
+ {
+  "key": "sunflower:yellow",
+  "variety": "sunflower",
+  "colour": "yellow",
+  "name": "Sunflower",
+  "role": "focal",
+  "price": 2.5,
+  "stock": 15
+ },
+ {
+  "key": "hydrangea:blue",
+  "variety": "hydrangea",
+  "colour": "blue",
+  "name": "Blue hydrangea",
+  "role": "focal",
+  "price": 6,
+  "stock": 6
+ },
+ {
+  "key": "hydrangea:white",
+  "variety": "hydrangea",
+  "colour": "white",
+  "name": "White hydrangea",
+  "role": "focal",
+  "price": 6,
+  "stock": 6
+ },
+ {
+  "key": "tulip:red",
+  "variety": "tulip",
+  "colour": "red",
+  "name": "Red tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 50
+ },
+ {
+  "key": "tulip:pink",
+  "variety": "tulip",
+  "colour": "pink",
+  "name": "Pink tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 50
+ },
+ {
+  "key": "tulip:yellow",
+  "variety": "tulip",
+  "colour": "yellow",
+  "name": "Yellow tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 40
+ },
+ {
+  "key": "tulip:white",
+  "variety": "tulip",
+  "colour": "white",
+  "name": "White tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "lily:white",
+  "variety": "lily",
+  "colour": "white",
+  "name": "White lily",
+  "role": "focal",
+  "price": 5,
+  "stock": 9
+ },
+ {
+  "key": "lily:pink",
+  "variety": "lily",
+  "colour": "pink",
+  "name": "Pink lily",
+  "role": "focal",
+  "price": 5,
+  "stock": 9
+ },
+ {
+  "key": "anemone:white",
+  "variety": "anemone",
+  "colour": "white",
+  "name": "White anemone",
+  "role": "focal",
+  "price": 2.5,
+  "stock": 14
+ },
+ {
+  "key": "protea:pink",
+  "variety": "protea",
+  "colour": "pink",
+  "name": "King protea",
+  "role": "focal",
+  "price": 9,
+  "stock": 4
+ },
+ {
+  "key": "gerbera:orange",
+  "variety": "gerbera",
+  "colour": "orange",
+  "name": "Orange gerbera",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "poppy:red",
+  "variety": "poppy",
+  "colour": "red",
+  "name": "Red poppy",
+  "role": "focal",
+  "price": 3,
+  "stock": 12
+ },
+ {
+  "key": "carnation:pink",
+  "variety": "carnation",
+  "colour": "pink",
+  "name": "Pink carnation",
+  "role": "secondary",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "carnation:red",
+  "variety": "carnation",
+  "colour": "red",
+  "name": "Red carnation",
+  "role": "secondary",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "carnation:white",
+  "variety": "carnation",
+  "colour": "white",
+  "name": "White carnation",
+  "role": "secondary",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "lisianthus:purple",
+  "variety": "lisianthus",
+  "colour": "purple",
+  "name": "Purple lisianthus",
+  "role": "secondary",
+  "price": 3.5,
+  "stock": 15
+ },
+ {
+  "key": "lisianthus:white",
+  "variety": "lisianthus",
+  "colour": "white",
+  "name": "White lisianthus",
+  "role": "secondary",
+  "price": 3.5,
+  "stock": 15
+ },
+ {
+  "key": "alstroemeria:pink",
+  "variety": "alstroemeria",
+  "colour": "pink",
+  "name": "Pink alstroemeria",
+  "role": "secondary",
+  "price": 2,
+  "stock": 25
+ },
+ {
+  "key": "chrysanthemum:white",
+  "variety": "chrysanthemum",
+  "colour": "white",
+  "name": "White chrysant",
+  "role": "focal",
+  "price": 2,
+  "stock": 25
+ },
+ {
+  "key": "snapdragon:pink",
+  "variety": "snapdragon",
+  "colour": "pink",
+  "name": "Snapdragon",
+  "role": "secondary",
+  "price": 3,
+  "stock": 15
+ },
+ {
+  "key": "delphinium:blue",
+  "variety": "delphinium",
+  "colour": "blue",
+  "name": "Delphinium",
+  "role": "secondary",
+  "price": 3.5,
+  "stock": 10
+ },
+ {
+  "key": "cosmos:pink",
+  "variety": "cosmos",
+  "colour": "pink",
+  "name": "Cosmos",
+  "role": "secondary",
+  "price": 1.5,
+  "stock": 20
+ },
+ {
+  "key": "iris:blue",
+  "variety": "iris",
+  "colour": "blue",
+  "name": "Blue iris",
+  "role": "secondary",
+  "price": 2.5,
+  "stock": 18
+ },
+ {
+  "key": "freesia:yellow",
+  "variety": "freesia",
+  "colour": "yellow",
+  "name": "Freesia",
+  "role": "secondary",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "sweetpea:lilac",
+  "variety": "sweetpea",
+  "colour": "lilac",
+  "name": "Sweet pea",
+  "role": "secondary",
+  "price": 2,
+  "stock": 15
+ },
+ {
+  "key": "hyacinth:blue",
+  "variety": "hyacinth",
+  "colour": "blue",
+  "name": "Hyacinth",
+  "role": "secondary",
+  "price": 2.5,
+  "stock": 12
+ },
+ {
+  "key": "narcissus:yellow",
+  "variety": "narcissus",
+  "colour": "yellow",
+  "name": "Narcissus",
+  "role": "secondary",
+  "price": 1.5,
+  "stock": 20
+ },
+ {
+  "key": "gypsophila:white",
+  "variety": "gypsophila",
+  "colour": "white",
+  "name": "Baby's breath",
+  "role": "filler",
+  "price": 1.5,
+  "stock": 30
+ },
+ {
+  "key": "waxflower:pink",
+  "variety": "waxflower",
+  "colour": "pink",
+  "name": "Waxflower",
+  "role": "filler",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "craspedia:yellow",
+  "variety": "craspedia",
+  "colour": "yellow",
+  "name": "Billy buttons",
+  "role": "filler",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "eryngium:blue",
+  "variety": "eryngium",
+  "colour": "blue",
+  "name": "Sea holly",
+  "role": "filler",
+  "price": 3,
+  "stock": 12
+ },
+ {
+  "key": "statice:purple",
+  "variety": "statice",
+  "colour": "purple",
+  "name": "Statice",
+  "role": "filler",
+  "price": 1.5,
+  "stock": 20
+ },
+ {
+  "key": "lavender:purple",
+  "variety": "lavender",
+  "colour": "purple",
+  "name": "Lavender",
+  "role": "filler",
+  "price": 1.5,
+  "stock": 25
+ },
+ {
+  "key": "forgetmenot:blue",
+  "variety": "forgetmenot",
+  "colour": "blue",
+  "name": "Forget-me-not",
+  "role": "filler",
+  "price": 2,
+  "stock": 15
+ },
+ {
+  "key": "orchid:white",
+  "variety": "orchid",
+  "colour": "white",
+  "name": "White orchid",
+  "role": "secondary",
+  "price": 6,
+  "stock": 8
+ },
+ {
+  "key": "stock:lilac",
+  "variety": "stock",
+  "colour": "lilac",
+  "name": "Lilac stock",
+  "role": "secondary",
+  "price": 3,
+  "stock": 15
+ },
+ {
+  "key": "amaryllis:red",
+  "variety": "amaryllis",
+  "colour": "red",
+  "name": "Red amaryllis",
+  "role": "focal",
+  "price": 8,
+  "stock": 8
+ },
+ {
+  "key": "amaryllis:white",
+  "variety": "amaryllis",
+  "colour": "white",
+  "name": "White amaryllis",
+  "role": "focal",
+  "price": 8,
+  "stock": 8
+ },
+ {
+  "key": "calla:white",
+  "variety": "calla",
+  "colour": "white",
+  "name": "Calla lily",
+  "role": "focal",
+  "price": 5,
+  "stock": 12
+ },
+ {
+  "key": "gardenrose:blush",
+  "variety": "gardenrose",
+  "colour": "blush",
+  "name": "Garden rose",
+  "role": "focal",
+  "price": 6.5,
+  "stock": 12
+ },
+ {
+  "key": "rose:yellow",
+  "variety": "rose",
+  "colour": "yellow",
+  "name": "Yellow rose",
+  "role": "focal",
+  "price": 3.5,
+  "stock": 24
+ },
+ {
+  "key": "rose:lilac",
+  "variety": "rose",
+  "colour": "lilac",
+  "name": "Lilac rose",
+  "role": "focal",
+  "price": 4,
+  "stock": 18
+ },
+ {
+  "key": "gerbera:pink",
+  "variety": "gerbera",
+  "colour": "pink",
+  "name": "Pink gerbera",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "gerbera:red",
+  "variety": "gerbera",
+  "colour": "red",
+  "name": "Red gerbera",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "gerbera:yellow",
+  "variety": "gerbera",
+  "colour": "yellow",
+  "name": "Yellow gerbera",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "chrysanthemum:yellow",
+  "variety": "chrysanthemum",
+  "colour": "yellow",
+  "name": "Yellow chrysant",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "chrysanthemum:bronze",
+  "variety": "chrysanthemum",
+  "colour": "bronze",
+  "name": "Bronze chrysant",
+  "role": "focal",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "anemone:red",
+  "variety": "anemone",
+  "colour": "red",
+  "name": "Red anemone",
+  "role": "focal",
+  "price": 2.5,
+  "stock": 14
+ },
+ {
+  "key": "anemone:blue",
+  "variety": "anemone",
+  "colour": "blue",
+  "name": "Blue anemone",
+  "role": "focal",
+  "price": 2.5,
+  "stock": 14
+ },
+ {
+  "key": "anemone:purple",
+  "variety": "anemone",
+  "colour": "purple",
+  "name": "Purple anemone",
+  "role": "focal",
+  "price": 2.5,
+  "stock": 14
+ },
+ {
+  "key": "lily:orange",
+  "variety": "lily",
+  "colour": "orange",
+  "name": "Orange lily",
+  "role": "focal",
+  "price": 5,
+  "stock": 9
+ },
+ {
+  "key": "tulip:purple",
+  "variety": "tulip",
+  "colour": "purple",
+  "name": "Purple tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "tulip:orange",
+  "variety": "tulip",
+  "colour": "orange",
+  "name": "Orange tulip",
+  "role": "focal",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "hydrangea:pink",
+  "variety": "hydrangea",
+  "colour": "pink",
+  "name": "Pink hydrangea",
+  "role": "focal",
+  "price": 6,
+  "stock": 6
+ },
+ {
+  "key": "ranunculus:red",
+  "variety": "ranunculus",
+  "colour": "red",
+  "name": "Red ranunculus",
+  "role": "focal",
+  "price": 3,
+  "stock": 14
+ },
+ {
+  "key": "ranunculus:yellow",
+  "variety": "ranunculus",
+  "colour": "yellow",
+  "name": "Yellow ranunculus",
+  "role": "focal",
+  "price": 3,
+  "stock": 14
+ },
+ {
+  "key": "sprayrose:pink",
+  "variety": "sprayrose",
+  "colour": "pink",
+  "name": "Spray rose",
+  "role": "secondary",
+  "price": 3.5,
+  "stock": 20
+ },
+ {
+  "key": "gladiolus:pink",
+  "variety": "gladiolus",
+  "colour": "pink",
+  "name": "Gladiolus",
+  "role": "secondary",
+  "price": 3,
+  "stock": 15
+ },
+ {
+  "key": "alstroemeria:white",
+  "variety": "alstroemeria",
+  "colour": "white",
+  "name": "White alstroemeria",
+  "role": "secondary",
+  "price": 2,
+  "stock": 25
+ },
+ {
+  "key": "alstroemeria:orange",
+  "variety": "alstroemeria",
+  "colour": "orange",
+  "name": "Orange alstroemeria",
+  "role": "secondary",
+  "price": 2,
+  "stock": 25
+ },
+ {
+  "key": "scabiosa:lilac",
+  "variety": "scabiosa",
+  "colour": "lilac",
+  "name": "Scabiosa",
+  "role": "secondary",
+  "price": 2.5,
+  "stock": 15
+ },
+ {
+  "key": "sweetwilliam:pink",
+  "variety": "sweetwilliam",
+  "colour": "pink",
+  "name": "Sweet William",
+  "role": "secondary",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "ilex:red",
+  "variety": "ilex",
+  "colour": "red",
+  "name": "Ilex berries",
+  "role": "filler",
+  "price": 4,
+  "stock": 15
+ },
+ {
+  "key": "skimmia:red",
+  "variety": "skimmia",
+  "colour": "red",
+  "name": "Skimmia",
+  "role": "filler",
+  "price": 3.5,
+  "stock": 15
+ },
+ {
+  "key": "hypericum:red",
+  "variety": "hypericum",
+  "colour": "red",
+  "name": "Hypericum berries",
+  "role": "filler",
+  "price": 2.5,
+  "stock": 20
+ },
+ {
+  "key": "queenanneslace:white",
+  "variety": "queenanneslace",
+  "colour": "white",
+  "name": "Queen Anne's lace",
+  "role": "filler",
+  "price": 2.5,
+  "stock": 15
+ },
+ {
+  "key": "solidago:yellow",
+  "variety": "solidago",
+  "colour": "yellow",
+  "name": "Solidago",
+  "role": "filler",
+  "price": 1.5,
+  "stock": 20
+ },
+ {
+  "key": "astilbe:pink",
+  "variety": "astilbe",
+  "colour": "pink",
+  "name": "Astilbe",
+  "role": "filler",
+  "price": 3,
+  "stock": 12
+ },
+ {
+  "key": "eucalyptus:green",
+  "variety": "eucalyptus",
+  "colour": "green",
+  "name": "Eucalyptus",
+  "role": "greenery",
+  "price": 2,
+  "stock": 40
+ },
+ {
+  "key": "seededeucalyptus:green",
+  "variety": "seededeucalyptus",
+  "colour": "green",
+  "name": "Seeded eucalyptus",
+  "role": "greenery",
+  "price": 2,
+  "stock": 30
+ },
+ {
+  "key": "ruscus:green",
+  "variety": "ruscus",
+  "colour": "green",
+  "name": "Ruscus",
+  "role": "greenery",
+  "price": 1.5,
+  "stock": 40
+ },
+ {
+  "key": "fern:green",
+  "variety": "fern",
+  "colour": "green",
+  "name": "Fern",
+  "role": "greenery",
+  "price": 1.25,
+  "stock": 30
+ },
+ {
+  "key": "olive:green",
+  "variety": "olive",
+  "colour": "green",
+  "name": "Olive branch",
+  "role": "greenery",
+  "price": 2.5,
+  "stock": 20
+ },
+ {
+  "key": "pittosporum:green",
+  "variety": "pittosporum",
+  "colour": "green",
+  "name": "Pittosporum",
+  "role": "greenery",
+  "price": 1.5,
+  "stock": 30
+ },
+ {
+  "key": "pine:green",
+  "variety": "pine",
+  "colour": "green",
+  "name": "Pine",
+  "role": "greenery",
+  "price": 3,
+  "stock": 15
+ },
+ {
+  "key": "salal:green",
+  "variety": "salal",
+  "colour": "green",
+  "name": "Salal",
+  "role": "greenery",
+  "price": 1.5,
+  "stock": 30
+ },
+ {
+  "key": "asparagusfern:green",
+  "variety": "asparagusfern",
+  "colour": "green",
+  "name": "Asparagus fern",
+  "role": "greenery",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "ivy:green",
+  "variety": "ivy",
+  "colour": "green",
+  "name": "Trailing ivy",
+  "role": "greenery",
+  "price": 1.5,
+  "stock": 25
+ },
+ {
+  "key": "pistache:green",
+  "variety": "pistache",
+  "colour": "green",
+  "name": "Pistache",
+  "role": "greenery",
+  "price": 1.5,
+  "stock": 30
+ },
+ {
+  "key": "myrtle:green",
+  "variety": "myrtle",
+  "colour": "green",
+  "name": "Myrtle",
+  "role": "greenery",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "monstera:green",
+  "variety": "monstera",
+  "colour": "green",
+  "name": "Monstera leaf",
+  "role": "greenery",
+  "price": 3.5,
+  "stock": 10
+ },
+ {
+  "key": "aspidistra:green",
+  "variety": "aspidistra",
+  "colour": "green",
+  "name": "Aspidistra leaf",
+  "role": "greenery",
+  "price": 2,
+  "stock": 15
+ },
+ {
+  "key": "beargrass:green",
+  "variety": "beargrass",
+  "colour": "green",
+  "name": "Bear grass",
+  "role": "greenery",
+  "price": 1,
+  "stock": 30
+ },
+ {
+  "key": "silverdollar:green",
+  "variety": "silverdollar",
+  "colour": "green",
+  "name": "Silver dollar eucalyptus",
+  "role": "greenery",
+  "price": 2.5,
+  "stock": 25
+ },
+ {
+  "key": "willoweucalyptus:green",
+  "variety": "willoweucalyptus",
+  "colour": "green",
+  "name": "Willow eucalyptus",
+  "role": "greenery",
+  "price": 2.5,
+  "stock": 25
+ },
+ {
+  "key": "dustymiller:green",
+  "variety": "dustymiller",
+  "colour": "green",
+  "name": "Dusty miller",
+  "role": "greenery",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "bupleurum:green",
+  "variety": "bupleurum",
+  "colour": "green",
+  "name": "Bupleurum",
+  "role": "greenery",
+  "price": 2,
+  "stock": 20
+ },
+ {
+  "key": "laurel:green",
+  "variety": "laurel",
+  "colour": "green",
+  "name": "Bay laurel",
+  "role": "greenery",
+  "price": 2,
+  "stock": 20
+ }
+]

@@ -1,0 +1,16 @@
+# Copy to .dev.vars for local `npm run dev` / `npm run preview` (never commit .dev.vars)
+# On Cloudflare Workers production, add secrets in Dashboard (Settings -> Variables and Secrets) or:
+#   npx cf secret put <NAME>
+
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+SESSION_SECRET=
+GEMINI_API_KEY=
+GROQ_API_KEY=
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+BREVO_SENDER_NAME=ÉN Floral Studio
+SHOP_NOTIFY_EMAIL=
+VIETQR_BANK_ID=MB
+VIETQR_ACCOUNT_NO=000088886666
+VIETQR_ACCOUNT_NAME=TIEM HOA EN

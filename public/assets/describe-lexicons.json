@@ -1,0 +1,777 @@
+{
+ "oe": {
+  "red": [
+   "red",
+   "reds",
+   "scarlet",
+   "crimson",
+   "ruby",
+   "cherry",
+   "rot",
+   "rote",
+   "roten",
+   "roter",
+   "rouge",
+   "rouges",
+   "rojo",
+   "roja",
+   "rojos",
+   "rojas",
+   "rosso",
+   "rossa",
+   "rossi",
+   "rosse",
+   "rood"
+  ],
+  "blush": [
+   "blush",
+   "pale pink",
+   "light pink",
+   "baby pink",
+   "soft pink",
+   "dusty pink",
+   "dusky pink",
+   "zartrosa",
+   "hellrosa",
+   "rosa claro",
+   "rosa chiaro",
+   "lichtroze"
+  ],
+  "pink": [
+   "pink",
+   "pinks",
+   "hot pink",
+   "fuchsia",
+   "magenta",
+   "rosy",
+   "candy pink",
+   "bright pink",
+   "rosa",
+   "rosafarben",
+   "roze"
+  ],
+  "white": [
+   "white",
+   "whites",
+   "cream",
+   "creamy",
+   "ivory",
+   "snow",
+   "off white",
+   "weiß",
+   "weiss",
+   "weiße",
+   "weisse",
+   "weißen",
+   "weissen",
+   "creme",
+   "blanc",
+   "blanche",
+   "blancs",
+   "blanches",
+   "blanco",
+   "blanca",
+   "blancos",
+   "blancas",
+   "bianco",
+   "bianca",
+   "bianchi",
+   "bianche",
+   "witte"
+  ],
+  "peach": [
+   "peach",
+   "peachy",
+   "apricot",
+   "nude",
+   "pfirsich",
+   "aprikose",
+   "pêche",
+   "melocotón",
+   "albaricoque"
+  ],
+  "orange": [
+   "orange",
+   "oranges",
+   "tangerine",
+   "amber",
+   "orangene",
+   "naranja",
+   "arancione",
+   "oranje"
+  ],
+  "yellow": [
+   "yellow",
+   "yellows",
+   "gold",
+   "golden",
+   "mustard",
+   "lemon",
+   "sunshine",
+   "sunny",
+   "gelb",
+   "gelbe",
+   "gelben",
+   "gelber",
+   "jaune",
+   "jaunes",
+   "amarillo",
+   "amarilla",
+   "amarillos",
+   "amarillas",
+   "giallo",
+   "gialla",
+   "gialli",
+   "gialle",
+   "geel",
+   "gele"
+  ],
+  "burgundy": [
+   "burgundy",
+   "wine",
+   "plum",
+   "maroon",
+   "oxblood",
+   "deep red",
+   "dark red",
+   "claret",
+   "merlot",
+   "bordeaux",
+   "weinrot",
+   "dunkelrot",
+   "burdeos"
+  ],
+  "purple": [
+   "purple",
+   "purples",
+   "violet",
+   "aubergine",
+   "deep purple",
+   "violett",
+   "violette",
+   "morado",
+   "morada",
+   "paars",
+   "paarse"
+  ],
+  "lilac": [
+   "lilac",
+   "mauve",
+   "lavender coloured",
+   "lavender-coloured",
+   "pale purple",
+   "light purple",
+   "wisteria",
+   "lila",
+   "fliederfarben",
+   "lilas"
+  ],
+  "blue": [
+   "blue",
+   "blues",
+   "navy",
+   "sky blue",
+   "cornflower",
+   "cobalt",
+   "azure",
+   "indigo",
+   "blau",
+   "blaue",
+   "blauen",
+   "blauer",
+   "hellblau",
+   "dunkelblau",
+   "bleu",
+   "bleue",
+   "bleus",
+   "bleues",
+   "azul",
+   "azules",
+   "blu",
+   "blauw",
+   "blauwe"
+  ],
+  "coral": [
+   "coral",
+   "salmon",
+   "koralle",
+   "lachs",
+   "corail"
+  ],
+  "bronze": [
+   "bronze",
+   "copper",
+   "rust",
+   "burnt orange",
+   "terracotta",
+   "kupfer",
+   "cuivre"
+  ],
+  "green": [
+   "green",
+   "greens",
+   "sage",
+   "mint",
+   "lime",
+   "grün",
+   "grüne",
+   "grünen",
+   "vert",
+   "verte",
+   "verde",
+   "verdi",
+   "groen"
+  ]
+ },
+ "F": {
+  "red": [
+   "burgundy",
+   "coral",
+   "pink"
+  ],
+  "blush": [
+   "pink",
+   "peach",
+   "white"
+  ],
+  "pink": [
+   "blush",
+   "coral",
+   "lilac"
+  ],
+  "white": [
+   "blush",
+   "peach"
+  ],
+  "peach": [
+   "coral",
+   "blush",
+   "orange"
+  ],
+  "orange": [
+   "peach",
+   "coral",
+   "bronze",
+   "yellow"
+  ],
+  "yellow": [
+   "orange",
+   "peach",
+   "white"
+  ],
+  "burgundy": [
+   "red",
+   "purple"
+  ],
+  "purple": [
+   "lilac",
+   "burgundy",
+   "blue"
+  ],
+  "lilac": [
+   "purple",
+   "blue",
+   "blush"
+  ],
+  "blue": [
+   "lilac",
+   "purple",
+   "white"
+  ],
+  "coral": [
+   "peach",
+   "pink",
+   "orange"
+  ],
+  "bronze": [
+   "orange",
+   "burgundy",
+   "peach"
+  ],
+  "green": [
+   "white"
+  ]
+ },
+ "me": {
+  "soft": [
+   "soft",
+   "pastel",
+   "pastels",
+   "gentle",
+   "romantic",
+   "delicate",
+   "dreamy",
+   "subtle",
+   "muted",
+   "calm",
+   "light",
+   "zart",
+   "sanft",
+   "pastell",
+   "pastellig"
+  ],
+  "bright": [
+   "bright",
+   "colourful",
+   "colorful",
+   "cheerful",
+   "happy",
+   "vibrant",
+   "bold",
+   "fun",
+   "zingy",
+   "joyful",
+   "rainbow",
+   "uplifting",
+   "bunt",
+   "fröhlich",
+   "farbenfroh",
+   "coloré",
+   "colorido",
+   "colorato",
+   "kleurrijk"
+  ],
+  "moody": [
+   "moody",
+   "dark",
+   "dramatic",
+   "deep",
+   "jewel",
+   "rich",
+   "gothic",
+   "autumnal",
+   "wintry",
+   "dunkel",
+   "dunkles",
+   "dunkle"
+  ],
+  "classic": [
+   "classic",
+   "elegant",
+   "simple",
+   "timeless",
+   "chic",
+   "minimal",
+   "understated",
+   "sophisticated",
+   "neutral"
+  ],
+  "wild": [
+   "wild",
+   "meadow",
+   "garden",
+   "natural",
+   "rustic",
+   "loose",
+   "just picked",
+   "country",
+   "cottage",
+   "whimsical"
+  ]
+ },
+ "V": {
+  "soft": [
+   "blush",
+   "pink",
+   "white",
+   "peach",
+   "lilac"
+  ],
+  "bright": [
+   "yellow",
+   "orange",
+   "pink",
+   "coral",
+   "red"
+  ],
+  "moody": [
+   "burgundy",
+   "red",
+   "purple",
+   "blue"
+  ],
+  "classic": [
+   "white",
+   "blush"
+  ],
+  "wild": [
+   "blue",
+   "yellow",
+   "white",
+   "lilac",
+   "pink"
+  ]
+ },
+ "be": {
+  "birthday": [
+   "birthday",
+   "bday",
+   "b-day",
+   "turning"
+  ],
+  "anniversary": [
+   "anniversary"
+  ],
+  "romance": [
+   "valentine",
+   "valentines",
+   "girlfriend",
+   "boyfriend",
+   "wife",
+   "husband",
+   "partner",
+   "date night",
+   "romance",
+   "love her",
+   "love him",
+   "i love"
+  ],
+  "sympathy": [
+   "sympathy",
+   "funeral",
+   "condolence",
+   "condolences",
+   "passed away",
+   "loss",
+   "grieving",
+   "bereavement",
+   "memorial",
+   "in memory",
+   "died"
+  ],
+  "thanks": [
+   "thank",
+   "thanks",
+   "thank you",
+   "teacher",
+   "grateful",
+   "gratitude"
+  ],
+  "newbaby": [
+   "new baby",
+   "newborn",
+   "baby girl",
+   "baby boy",
+   "just had a baby",
+   "new mum",
+   "new mom",
+   "christening"
+  ],
+  "getwell": [
+   "get well",
+   "feel better",
+   "poorly",
+   "hospital",
+   "recovering",
+   "recovery",
+   "unwell"
+  ],
+  "wedding": [
+   "wedding",
+   "bride",
+   "bridal",
+   "engagement",
+   "engaged"
+  ],
+  "congrats": [
+   "congrats",
+   "congratulations",
+   "well done",
+   "new job",
+   "promotion",
+   "graduation",
+   "passed"
+  ],
+  "sorry": [
+   "sorry",
+   "apology",
+   "apologise",
+   "apologize",
+   "make up"
+  ]
+ },
+ "fe": {
+  "anniversary": [
+   "red",
+   "blush",
+   "pink",
+   "white"
+  ],
+  "romance": [
+   "red",
+   "pink",
+   "blush"
+  ],
+  "sympathy": [
+   "white",
+   "blush",
+   "lilac"
+  ],
+  "newbaby": [
+   "blush",
+   "white",
+   "lilac",
+   "blue",
+   "yellow"
+  ],
+  "getwell": [
+   "yellow",
+   "orange",
+   "white",
+   "peach"
+  ],
+  "wedding": [
+   "white",
+   "blush",
+   "peach"
+  ],
+  "thanks": [
+   "yellow",
+   "pink",
+   "peach",
+   "orange"
+  ],
+  "congrats": [
+   "yellow",
+   "orange",
+   "pink",
+   "coral"
+  ],
+  "birthday": [
+   "pink",
+   "yellow",
+   "orange",
+   "peach",
+   "coral"
+  ],
+  "sorry": [
+   "blush",
+   "white",
+   "peach",
+   "lilac"
+  ]
+ },
+ "ye": {
+  "rose": [
+   "roses",
+   "rosen"
+  ],
+  "lily": [
+   "lilies",
+   "lillies",
+   "lilly",
+   "stargazer",
+   "stargazers",
+   "lilien",
+   "lilie",
+   "lys",
+   "lirios",
+   "gigli",
+   "lelies"
+  ],
+  "calla": [
+   "calla",
+   "callas",
+   "calla lilies",
+   "arum",
+   "arum lily"
+  ],
+  "gypsophila": [
+   "gyp",
+   "gypsophila",
+   "baby's breath",
+   "babys breath",
+   "baby breath",
+   "schleierkraut"
+  ],
+  "chrysanthemum": [
+   "chrysanth",
+   "chrysanths",
+   "chrysanthemums",
+   "mums",
+   "mum flowers",
+   "chrysanthemen"
+  ],
+  "narcissus": [
+   "daffodil",
+   "daffodils",
+   "narcissi"
+  ],
+  "sweetpea": [
+   "sweet pea",
+   "sweet peas",
+   "sweetpeas"
+  ],
+  "forgetmenot": [
+   "forget me not",
+   "forget-me-not",
+   "forget-me-nots",
+   "forget me nots"
+  ],
+  "gardenrose": [
+   "garden rose",
+   "garden roses",
+   "david austin"
+  ],
+  "sprayrose": [
+   "spray rose",
+   "spray roses"
+  ],
+  "gerbera": [
+   "gerberas",
+   "gerbera daisy",
+   "gerbera daisies"
+  ],
+  "queenanneslace": [
+   "queen anne's lace",
+   "queen annes lace"
+  ],
+  "craspedia": [
+   "billy buttons",
+   "billy button"
+  ],
+  "eryngium": [
+   "sea holly",
+   "thistle",
+   "thistles"
+  ],
+  "hydrangea": [
+   "hydrangeas",
+   "hydrangea"
+  ],
+  "peony": [
+   "peonies",
+   "peony",
+   "pfingstrosen",
+   "pivoines",
+   "peonie",
+   "pioenen"
+  ],
+  "orchid": [
+   "orchids"
+  ],
+  "sunflower": [
+   "sunflowers",
+   "sonnenblumen",
+   "sonnenblume",
+   "tournesols",
+   "girasoles",
+   "girasoli",
+   "zonnebloemen"
+  ],
+  "tulip": [
+   "tulips",
+   "tulpen",
+   "tulipes",
+   "tulipanes",
+   "tulipani"
+  ],
+  "carnation": [
+   "carnations",
+   "nelken",
+   "claveles",
+   "garofani",
+   "anjers"
+  ],
+  "dahlia": [
+   "dahlias"
+  ],
+  "anemone": [
+   "anemones"
+  ],
+  "ranunculus": [
+   "ranunculi",
+   "ranunculuses",
+   "ranunculus"
+  ],
+  "delphinium": [
+   "delphiniums",
+   "larkspur"
+  ],
+  "freesia": [
+   "freesias"
+  ],
+  "hyacinth": [
+   "hyacinths"
+  ],
+  "iris": [
+   "irises",
+   "iris"
+  ],
+  "lisianthus": [
+   "lisianthus",
+   "eustoma"
+  ],
+  "alstroemeria": [
+   "alstroemerias",
+   "alstroemeria",
+   "peruvian lily",
+   "peruvian lilies"
+  ],
+  "snapdragon": [
+   "snapdragons",
+   "antirrhinum"
+  ],
+  "protea": [
+   "proteas",
+   "king protea"
+  ],
+  "poppy": [
+   "poppies"
+  ],
+  "amaryllis": [
+   "amaryllis",
+   "amaryllises"
+  ],
+  "lavender": [
+   "lavender"
+  ],
+  "eucalyptus": [
+   "eucalyptus",
+   "euc",
+   "eucalypt"
+  ],
+  "ilex": [
+   "holly berries",
+   "ilex"
+  ],
+  "hypericum": [
+   "hypericum",
+   "berries"
+  ]
+ },
+ "ne": {
+  "one": 1,
+  "two": 2,
+  "three": 3,
+  "four": 4,
+  "five": 5,
+  "six": 6,
+  "seven": 7,
+  "eight": 8,
+  "nine": 9,
+  "ten": 10,
+  "eleven": 11,
+  "twelve": 12,
+  "thirteen": 13,
+  "fourteen": 14,
+  "fifteen": 15,
+  "sixteen": 16,
+  "seventeen": 17,
+  "eighteen": 18,
+  "nineteen": 19,
+  "twenty": 20,
+  "twenty five": 25,
+  "thirty": 30,
+  "forty": 40,
+  "fifty": 50,
+  "dozen": 12,
+  "a dozen": 12,
+  "half a dozen": 6,
+  "two dozen": 24,
+  "a couple of": 2,
+  "a few": 5
+ },
+ "neverRe": "\\b(no|not|without|avoid|avoiding|except|minus|hates?|dislikes?|allergic to|allergy to|nothing|none|never|skip|exclude|excluding|isn'?t keen on|not keen on|doesn'?t like|don'?t like|does not like|do not like|can'?t stand|not a fan of|no more|ohne|keine?n?|keiner|nicht|sans|pas de|pas d'|sin|senza|geen|zonder|niet)\\b",
+ "onlyRe": "\\b(only|just|all|purely|nothing but)\\b"
+}
