@@ -23,8 +23,8 @@ export function MainHero({ onExploreCollection, onOpenStudio }: MainHeroProps) {
           <img
             src={EDITORIAL_HERO.desktopSrc}
             alt={EDITORIAL_HERO.alt}
-            width={1376}
-            height={832}
+            width={2752}
+            height={1664}
             className="ed-hero-img"
             loading="eager"
             decoding="async"
