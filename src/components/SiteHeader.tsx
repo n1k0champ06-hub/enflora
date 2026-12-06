@@ -186,6 +186,15 @@ export function SiteHeader({
           onClick={() => handleSection('top')}
           aria-label="ÉN Floral Studio — Trang chủ"
         >
+          <img
+            src="/assets/en/logo-en.png"
+            alt=""
+            width={220}
+            height={218}
+            className="ed-wordmark-logo"
+            aria-hidden="true"
+            decoding="async"
+          />
           <span className="ed-wordmark-text">ÉN</span>
           <span className="ed-wordmark-sub">Sài Gòn</span>
         </button>
